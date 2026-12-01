@@ -14,13 +14,13 @@ x install groovy
 
 ## 代码洞察
 
-合计: **841,804** 行代码（覆盖前 5 种语言、共 **5655** 个文件）。
+合计: **842,001** 行代码（覆盖前 5 种语言、共 **5655** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Groovy | 477,781 | 116,047 | 64,613 | 3135 |
-| Java | 292,207 | 229,598 | 48,633 | 2368 |
-| AsciiDoc | 52,934 | 405 | 15,647 | 124 |
+| Groovy | 477,962 | 116,057 | 64,640 | 3135 |
+| Java | 292,221 | 229,600 | 48,634 | 2368 |
+| AsciiDoc | 52,936 | 405 | 15,647 | 124 |
 | Json | 5,175 | 0 | 34 | 7 |
 | Xml | 4,571 | 643 | 107 | 21 |
 
@@ -30,9 +30,9 @@ x install groovy
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Code-Review** (1/10) — Found 3/21 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -46,18 +46,18 @@ x install groovy
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 1994 · **开放 PR**: 33 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 24387
+- **发布数**: 0 · **已合并 PR**: 1996 · **开放 PR**: 34 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 24391
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 155 | 27 | 0 | 0 | 388 |
-| last60d | 2026-10-01 | 0 | 322 | 29 | 0 | 0 | 728 |
-| 90d | 2026-09-01 | 0 | 417 | 29 | 0 | 0 | 856 |
-| last180d | 2026-06-03 | 0 | 651 | 30 | 0 | 0 | 1438 |
-| 360d | 2025-12-05 | 0 | 837 | 32 | 0 | 0 | 2375 |
-| last720d | 2024-12-10 | 0 | 1015 | 33 | 0 | 0 | 3128 |
+| 30d | 2026-11-01 | 0 | 152 | 28 | 0 | 0 | 392 |
+| last60d | 2026-10-02 | 0 | 324 | 30 | 0 | 0 | 732 |
+| 90d | 2026-09-02 | 0 | 405 | 30 | 0 | 0 | 860 |
+| last180d | 2026-06-04 | 0 | 652 | 31 | 0 | 0 | 1442 |
+| 360d | 2025-12-06 | 0 | 839 | 33 | 0 | 0 | 2379 |
+| last720d | 2024-12-11 | 0 | 1016 | 34 | 0 | 0 | 3129 |
 
 ## 改进这些数据
 
@@ -68,4 +68,4 @@ groovy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:14:25Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:50:41Z._

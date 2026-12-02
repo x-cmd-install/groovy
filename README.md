@@ -14,13 +14,13 @@ x install groovy
 
 ## Code insight
 
-Total: **842,001** lines of code across **5655** files in the top 5 languages.
+Total: **845,218** lines of code across **5661** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 477,962 | 116,057 | 64,640 | 3135 |
-| Java | 292,221 | 229,600 | 48,634 | 2368 |
-| AsciiDoc | 52,936 | 405 | 15,647 | 124 |
+| Groovy | 479,090 | 116,124 | 64,780 | 3137 |
+| Java | 294,279 | 229,961 | 48,875 | 2372 |
+| AsciiDoc | 52,967 | 405 | 15,647 | 124 |
 | Json | 5,175 | 0 | 34 | 7 |
 | Xml | 4,571 | 643 | 107 | 21 |
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,496 · **Forks**: 1,917 · **Open issues**: 0 · **Contributors**: 388
+- **Stars**: 5,499 · **Forks**: 1,917 · **Open issues**: 0 · **Contributors**: 388
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1996 · **Open PRs**: 34 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24391
+- **Releases**: 0 · **Merged PRs**: 2000 · **Open PRs**: 24 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24396
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 152 | 28 | 0 | 0 | 392 |
-| last60d | 2026-10-02 | 0 | 324 | 30 | 0 | 0 | 732 |
-| 90d | 2026-09-02 | 0 | 405 | 30 | 0 | 0 | 860 |
-| last180d | 2026-06-04 | 0 | 652 | 31 | 0 | 0 | 1442 |
-| 360d | 2025-12-06 | 0 | 839 | 33 | 0 | 0 | 2379 |
-| last720d | 2024-12-11 | 0 | 1016 | 34 | 0 | 0 | 3129 |
+| 30d | 2026-11-02 | 0 | 151 | 18 | 0 | 0 | 397 |
+| last60d | 2026-10-03 | 0 | 328 | 20 | 0 | 0 | 737 |
+| 90d | 2026-09-03 | 0 | 403 | 20 | 0 | 0 | 865 |
+| last180d | 2026-06-05 | 0 | 655 | 21 | 0 | 0 | 1447 |
+| 360d | 2025-12-07 | 0 | 843 | 23 | 0 | 0 | 2384 |
+| last720d | 2024-12-12 | 0 | 1020 | 24 | 0 | 0 | 3132 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for groovy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:50:41Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:55:13Z._

@@ -19,7 +19,7 @@ Total: **846,139** lines of code across **5664** files in the top 5 languages.
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Groovy | 479,819 | 116,179 | 64,871 | 3139 |
-| Java | 294,444 | 230,042 | 48,892 | 2373 |
+| Java | 294,444 | 230,047 | 48,892 | 2373 |
 | AsciiDoc | 52,985 | 405 | 15,654 | 124 |
 | Json | 5,184 | 0 | 34 | 7 |
 | Xml | 4,571 | 643 | 107 | 21 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,499 · **Forks**: 1,917 · **Open issues**: 0 · **Contributors**: 388
+- **Stars**: 5,499 · **Forks**: 1,916 · **Open issues**: 0 · **Contributors**: 387
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2006 · **Open PRs**: 27 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24404
+- **Releases**: 0 · **Merged PRs**: 2008 · **Open PRs**: 30 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24406
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 111 | 20 | 0 | 0 | 405 |
-| last60d | 2026-10-06 | 0 | 331 | 23 | 0 | 0 | 745 |
-| 90d | 2026-09-06 | 0 | 386 | 23 | 0 | 0 | 873 |
-| last180d | 2026-06-08 | 0 | 654 | 24 | 0 | 0 | 1455 |
-| 360d | 2025-12-10 | 0 | 848 | 26 | 0 | 0 | 2392 |
-| last720d | 2024-12-15 | 0 | 1025 | 27 | 0 | 0 | 3137 |
+| 30d | 2026-11-06 | 0 | 100 | 23 | 0 | 0 | 314 |
+| last60d | 2026-10-07 | 0 | 333 | 26 | 0 | 0 | 726 |
+| 90d | 2026-09-07 | 0 | 383 | 26 | 0 | 0 | 787 |
+| last180d | 2026-06-09 | 0 | 656 | 27 | 0 | 0 | 1413 |
+| 360d | 2025-12-11 | 0 | 850 | 29 | 0 | 0 | 2388 |
+| last720d | 2024-12-16 | 0 | 1027 | 30 | 0 | 0 | 3139 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for groovy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:04:10Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:42:05Z._

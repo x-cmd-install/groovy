@@ -1,56 +1,49 @@
 - repo: openindiana
   subrepo: hipster
   srcname: groovy
-  binname: developer/groovy-50
+  binname: developer/groovy-60
   visiblename: groovy
-  version: 5.1.0
+  version: 6.0.0
   origversion: null
   status: legacy
   summary: Groovy is a Java-based scripting language
   categories:
     - Development/Java
-- repo: nix_stable_24_11
-  srcname: groovy
-  visiblename: groovy
-  version: 4.0.23
-  origversion: null
-  status: outdated
-  summary: Agile dynamic language for the Java Platform
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: groovy
-  visiblename: groovy
-  version: 4.0.26
-  origversion: null
-  status: outdated
-  summary: Agile dynamic language for the Java Platform
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - Apache-2.0
 - repo: openindiana
   subrepo: hipster
   srcname: groovy
-  binname: developer/groovy-50
+  binname: developer/groovy-60
   visiblename: groovy
-  version: 5.1.1
+  version: 6.0.1
   origversion: null
-  status: legacy
+  status: newest
   summary: Groovy is a Java-based scripting language
   categories:
     - Development/Java
-- repo: debian_14
-  subrepo: forky/main
+- repo: raspbian_stable
+  subrepo: main
+  srcname: groovy
+  binnames:
+    - groovy
+    - groovy-doc
+  visiblename: groovy
+  version: 2.4.21
+  origversion: 2.4.21-10
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - fnatter@gmx.net
+  categories:
+    - java
+- repo: raspbian_testing
+  subrepo: main
   srcname: groovy
   binnames:
     - groovy
     - groovy-doc
   visiblename: groovy
   version: 2.5.23
-  origversion: 2.5.23-3
+  origversion: 2.5.23-4
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -104,7 +97,7 @@
   visiblename: groovy
   version: 6.0.0
   origversion: 6.0.0-alt1
-  status: newest
+  status: outdated
   summary: Groovy programming language
   maintainers:
     - xeno@altlinux.org
@@ -153,24 +146,24 @@
     - fnatter@gmx.net
 - repo: arch
   subrepo: extra
-  srcname: groovy-docs
-  binname: groovy-docs
-  visiblename: groovy-docs
-  version: 6.0.0
-  origversion: 6.0.0-1
-  status: newest
-  summary: Documentation for the Groovy programming language
-  licenses:
-    - Apache-2.0
-- repo: arch
-  subrepo: extra
   srcname: groovy
   binname: groovy
   visiblename: groovy
   version: 6.0.0
   origversion: 6.0.0-1
-  status: newest
+  status: outdated
   summary: Programming language for the Java platform, inspired by Python, Ruby and Smalltalk
+  licenses:
+    - Apache-2.0
+- repo: arch
+  subrepo: extra
+  srcname: groovy-docs
+  binname: groovy-docs
+  visiblename: groovy-docs
+  version: 6.0.0
+  origversion: 6.0.0-1
+  status: outdated
+  summary: Documentation for the Groovy programming language
   licenses:
     - Apache-2.0
 - repo: artix
@@ -180,7 +173,7 @@
   visiblename: groovy
   version: 6.0.0
   origversion: 6.0.0-1
-  status: newest
+  status: outdated
   summary: Programming language for the Java platform, inspired by Python, Ruby and Smalltalk
   licenses:
     - Apache-2.0
@@ -236,6 +229,21 @@
     - fnatter@gmx.net
   categories:
     - java
+- repo: debian_14
+  subrepo: forky/main
+  srcname: groovy
+  binnames:
+    - groovy
+    - groovy-doc
+  visiblename: groovy
+  version: 2.5.23
+  origversion: 2.5.23-4
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - fnatter@gmx.net
+  categories:
+    - java
 - repo: debian_unstable
   subrepo: sid/main
   srcname: groovy
@@ -244,7 +252,7 @@
     - groovy-doc
   visiblename: groovy
   version: 2.5.23
-  origversion: 2.5.23-3
+  origversion: 2.5.23-4
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -304,7 +312,7 @@
     - groovy-doc
   visiblename: groovy
   version: 2.5.23
-  origversion: 2.5.23-3
+  origversion: 2.5.23-4
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -316,7 +324,7 @@
   binname: groovy
   visiblename: lang/groovy
   version: 2.4.21
-  origversion: 2.4.21_2
+  origversion: 2.4.21_3
   status: outdated
   summary: Agile dynamic language for the JVM
   maintainers:
@@ -335,14 +343,14 @@
 - repo: homebrew
   srcname: groovy
   visiblename: groovy
-  version: 6.0.0
+  version: 6.0.1
   origversion: null
   status: newest
   summary: Java-based scripting language
 - repo: homebrew
   srcname: groovysdk
   visiblename: groovysdk
-  version: 6.0.0
+  version: 6.0.1
   origversion: null
   status: newest
   summary: 'SDK for Groovy: a Java-based scripting language'
@@ -353,8 +361,8 @@
     - groovy
     - groovy-doc
   visiblename: groovy
-  version: 2.4.21
-  origversion: 2.4.21-14
+  version: 2.5.23
+  origversion: 2.5.23-3
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -365,7 +373,7 @@
   srcname: lang/groovy
   binname: groovy
   visiblename: groovy
-  version: 6.0.0
+  version: 6.0.1
   origversion: null
   status: newest
   summary: Groovy -- a Java-based scripting language
@@ -378,24 +386,24 @@
     - lang
 - repo: manjaro_stable
   subrepo: extra
-  srcname: groovy-docs
-  binname: groovy-docs
-  visiblename: groovy-docs
+  srcname: groovy
+  binname: groovy
+  visiblename: groovy
   version: 6.0.0
   origversion: 6.0.0-1
-  status: newest
-  summary: Documentation for the Groovy programming language
+  status: outdated
+  summary: Programming language for the Java platform, inspired by Python, Ruby and Smalltalk
   licenses:
     - Apache-2.0
 - repo: manjaro_stable
   subrepo: extra
-  srcname: groovy
-  binname: groovy
-  visiblename: groovy
+  srcname: groovy-docs
+  binname: groovy-docs
+  visiblename: groovy-docs
   version: 6.0.0
   origversion: 6.0.0-1
-  status: newest
-  summary: Programming language for the Java platform, inspired by Python, Ruby and Smalltalk
+  status: outdated
+  summary: Documentation for the Groovy programming language
   licenses:
     - Apache-2.0
 - repo: manjaro_testing
@@ -405,7 +413,7 @@
   visiblename: groovy
   version: 6.0.0
   origversion: 6.0.0-1
-  status: newest
+  status: outdated
   summary: Programming language for the Java platform, inspired by Python, Ruby and Smalltalk
   licenses:
     - Apache-2.0
@@ -416,18 +424,7 @@
   visiblename: groovy-docs
   version: 6.0.0
   origversion: 6.0.0-1
-  status: newest
-  summary: Documentation for the Groovy programming language
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: groovy-docs
-  binname: groovy-docs
-  visiblename: groovy-docs
-  version: 6.0.0
-  origversion: 6.0.0-1
-  status: newest
+  status: outdated
   summary: Documentation for the Groovy programming language
   licenses:
     - Apache-2.0
@@ -438,8 +435,19 @@
   visiblename: groovy
   version: 6.0.0
   origversion: 6.0.0-1
-  status: newest
+  status: outdated
   summary: Programming language for the Java platform, inspired by Python, Ruby and Smalltalk
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: groovy-docs
+  binname: groovy-docs
+  visiblename: groovy-docs
+  version: 6.0.0
+  origversion: 6.0.0-1
+  status: outdated
+  summary: Documentation for the Groovy programming language
   licenses:
     - Apache-2.0
 - repo: nix_stable_24_05
@@ -449,6 +457,28 @@
   origversion: null
   status: outdated
   summary: An agile dynamic language for the Java Platform
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: groovy
+  visiblename: groovy
+  version: 4.0.23
+  origversion: null
+  status: outdated
+  summary: Agile dynamic language for the Java Platform
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: groovy
+  visiblename: groovy
+  version: 4.0.26
+  origversion: null
+  status: outdated
+  summary: Agile dynamic language for the Java Platform
   maintainers:
     - mail@pascal-wittmann.de
   licenses:
@@ -475,28 +505,28 @@
     - mail@pascal-wittmann.de
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: groovy
   visiblename: groovy
   version: 6.0.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Agile dynamic language for the Java Platform
   maintainers:
     - mail@pascal-wittmann.de
   licenses:
     - Apache-2.0
-- repo: openindiana
-  subrepo: hipster
+- repo: nix_unstable
   srcname: groovy
-  binname: developer/groovy-50
   visiblename: groovy
-  version: 5.1.2
+  version: 6.0.0
   origversion: null
-  status: legacy
-  summary: Groovy is a Java-based scripting language
-  categories:
-    - Development/Java
+  status: outdated
+  summary: Agile dynamic language for the Java Platform
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - Apache-2.0
 - repo: openindiana
   subrepo: hipster
   srcname: groovy
@@ -579,6 +609,39 @@
   srcname: groovy
   binname: developer/groovy-50
   visiblename: groovy
+  version: 5.1.0
+  origversion: null
+  status: legacy
+  summary: Groovy is a Java-based scripting language
+  categories:
+    - Development/Java
+- repo: openindiana
+  subrepo: hipster
+  srcname: groovy
+  binname: developer/groovy-50
+  visiblename: groovy
+  version: 5.1.1
+  origversion: null
+  status: legacy
+  summary: Groovy is a Java-based scripting language
+  categories:
+    - Development/Java
+- repo: openindiana
+  subrepo: hipster
+  srcname: groovy
+  binname: developer/groovy-50
+  visiblename: groovy
+  version: 5.1.2
+  origversion: null
+  status: legacy
+  summary: Groovy is a Java-based scripting language
+  categories:
+    - Development/Java
+- repo: openindiana
+  subrepo: hipster
+  srcname: groovy
+  binname: developer/groovy-50
+  visiblename: groovy
   version: 5.1.3
   origversion: null
   status: legacy
@@ -588,11 +651,11 @@
 - repo: openindiana
   subrepo: hipster
   srcname: groovy
-  binname: developer/groovy-60
+  binname: developer/groovy-50
   visiblename: groovy
-  version: 6.0.0
+  version: 5.1.4
   origversion: null
-  status: newest
+  status: legacy
   summary: Groovy is a Java-based scripting language
   categories:
     - Development/Java
@@ -652,28 +715,6 @@
     - Apache-2.0 AND BSD-3-Clause AND EPL-1.0 AND SUSE-Public-Domain AND CC-BY-2.5
   categories:
     - Development/Libraries/Java
-- repo: parabola
-  subrepo: extra
-  srcname: groovy
-  binname: groovy
-  visiblename: groovy
-  version: 6.0.0
-  origversion: 6.0.0-1
-  status: newest
-  summary: Programming language for the Java platform, inspired by Python, Ruby and Smalltalk
-  licenses:
-    - Apache-2.0
-- repo: parabola
-  subrepo: extra
-  srcname: groovy-docs
-  binname: groovy-docs
-  visiblename: groovy-docs
-  version: 6.0.0
-  origversion: 6.0.0-1
-  status: newest
-  summary: Documentation for the Groovy programming language
-  licenses:
-    - Apache-2.0
 - repo: pardus_21
   subrepo: main
   srcname: groovy
@@ -770,79 +811,38 @@
     - fnatter@gmx.net
   categories:
     - java
-- repo: raspbian_stable
-  subrepo: main
-  srcname: groovy
-  binnames:
-    - groovy
-    - groovy-doc
-  visiblename: groovy
-  version: 2.4.21
-  origversion: 2.4.21-10
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - fnatter@gmx.net
-  categories:
-    - java
-- repo: raspbian_testing
-  subrepo: main
-  srcname: groovy
-  binnames:
-    - groovy
-    - groovy-doc
-  visiblename: groovy
-  version: 2.4.21
-  origversion: 2.4.21-14
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - fnatter@gmx.net
-  categories:
-    - java
 - repo: scoop
   subrepo: main
   binname: groovy
   visiblename: groovy
-  version: 6.0.0
+  version: 6.0.1
   origversion: null
   status: newest
   licenses:
     - Apache-2.0
+- repo: t2
+  srcname: groovy
+  visiblename: groovy
+  version: 0.1.2
+  origversion: null
+  status: outdated
+  summary: Groovy is a Python-to-JavaScript transpiler
+  maintainers:
+    - andrei32.t2@gmail.com
+  licenses:
+    - APL
+  categories:
+    - extra/tool
 - repo: termux
   srcname: groovy
   binname: groovy
   visiblename: groovy
   version: 6.0.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A powerful multi-faceted programming language for the JVM platform
   maintainers:
     - termux@github
-- repo: terra_39
-  srcname: groovy
-  binname: groovy
-  visiblename: groovy
-  version: 4.0.24
-  origversion: 4.0.24-1.fc39
-  status: outdated
-  summary: A multi-faceted language for the Java platform
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: groovy-docs
-  binname: groovy-docs
-  visiblename: groovy-docs
-  version: 4.0.24
-  origversion: 4.0.24-1.fc39
-  status: outdated
-  summary: Documentation for the Groovy programming language
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: terra_40
   srcname: groovy
   binname: groovy
@@ -895,8 +895,8 @@
   srcname: groovy
   binname: groovy
   visiblename: groovy
-  version: 6.0.0
-  origversion: 6.0.0-1.fcrawhide
+  version: 6.0.1
+  origversion: 6.0.1-1.fcrawhide
   status: newest
   summary: A multi-faceted language for the Java platform
   licenses:
@@ -907,8 +907,8 @@
   srcname: groovy-docs
   binname: groovy-docs
   visiblename: groovy-docs
-  version: 6.0.0
-  origversion: 6.0.0-1.fcrawhide
+  version: 6.0.1
+  origversion: 6.0.1-1.fcrawhide
   status: newest
   summary: Documentation for the Groovy programming language
   licenses:
@@ -1020,15 +1020,84 @@
     - fnatter@gmx.net
   categories:
     - universe/devel
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: groovy
+  binnames:
+    - groovy
+    - groovy-doc
+  visiblename: groovy
+  version: 2.5.23
+  origversion: 2.5.23-4build1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - fnatter@gmx.net
+  categories:
+    - universe/devel
 - repo: wikidata
   srcname: Q504453
   visiblename: Groovy
-  version: 6.0.0
+  version: 6.0.1
   origversion: null
   status: newest
   summary: programming language
   licenses:
     - Apache License 2.0
+- repo: gnuguix
+  srcname: groovy
+  binname: groovy
+  visiblename: groovy
+  version: 3.0.5
+  origversion: null
+  status: outdated
+  summary: Programming language for the JVM
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: groovy1.7.2
+  binnames:
+    - libgroovy1.7.2-java
+  visiblename: groovy1.7.2
+  version: 1.7.2
+  origversion: 1.7.2-1
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - brian.thomason@eucalyptus.com
+  categories:
+    - java
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: main
+  srcname: groovy1.7.2
+  binnames:
+    - libgroovy1.7.2-java
+  visiblename: groovy1.7.2
+  version: 1.7.2
+  origversion: 1.7.2-1
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - brian.thomason@eucalyptus.com
+  categories:
+    - java
+  vulnerable: true
+- repo: raspbian_testing
+  subrepo: main
+  srcname: groovy1.7.2
+  binnames:
+    - libgroovy1.7.2-java
+  visiblename: groovy1.7.2
+  version: 1.7.2
+  origversion: 1.7.2-1
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - brian.thomason@eucalyptus.com
+  categories:
+    - java
+  vulnerable: true
 - repo: amazon_2
   srcname: groovy
   visiblename: groovy
@@ -1054,14 +1123,21 @@
   categories:
     - Development/Languages
   vulnerable: true
-- repo: gnuguix
-  srcname: groovy
-  binname: groovy
-  visiblename: groovy
-  version: 3.0.5
-  origversion: null
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: groovy2
+  binnames:
+    - groovy2
+    - groovy2-doc
+  visiblename: groovy2
+  version: 2.4.5
+  origversion: 2.4.5-1
   status: outdated
-  summary: Programming language for the JVM
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - nomadium@debian.org
+  categories:
+    - universe/misc
   vulnerable: true
 - repo: openeuler_20_03_lts_sp3
   srcname: groovy
@@ -1104,36 +1180,6 @@
   visiblename: groovy18
   version: 1.8.9
   origversion: 1.8.9-1.oe2003sp4
-  status: legacy
-  summary: Dynamic language for the Java Platform
-  licenses:
-    - ASL 2.0 and BSD and EPL and Public Domain and CC-BY
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_22_03_lts_sp1
-  srcname: groovy
-  binnames:
-    - groovy
-  visiblename: groovy
-  version: 2.4.8
-  origversion: 2.4.8-11.oe2203sp1
-  status: outdated
-  summary: Dynamic language for the Java Platform
-  licenses:
-    - ASL 2.0 and BSD and EPL-1.0 and Public Domain and ANTLR-PD and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_22_03_lts_sp1
-  srcname: groovy18
-  binnames:
-    - groovy18
-    - groovy18-lib
-    - groovy18-javadoc
-  visiblename: groovy18
-  version: 1.8.9
-  origversion: 1.8.9-1.oe2203sp1
   status: legacy
   summary: Dynamic language for the Java Platform
   licenses:
@@ -1402,67 +1448,6 @@
   categories:
     - Development/Java
   vulnerable: true
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: groovy
-  binnames:
-    - groovy
-    - groovy-doc
-  visiblename: groovy
-  version: 2.4.16
-  origversion: 2.4.16-2
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - fnatter@gmx.net
-  categories:
-    - java
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: groovy1.7.2
-  binnames:
-    - libgroovy1.7.2-java
-  visiblename: groovy1.7.2
-  version: 1.7.2
-  origversion: 1.7.2-1
-  status: legacy
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - brian.thomason@eucalyptus.com
-  categories:
-    - java
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: groovy1.7.2
-  binnames:
-    - libgroovy1.7.2-java
-  visiblename: groovy1.7.2
-  version: 1.7.2
-  origversion: 1.7.2-1
-  status: legacy
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - brian.thomason@eucalyptus.com
-  categories:
-    - java
-  vulnerable: true
-- repo: raspbian_testing
-  subrepo: main
-  srcname: groovy1.7.2
-  binnames:
-    - libgroovy1.7.2-java
-  visiblename: groovy1.7.2
-  version: 1.7.2
-  origversion: 1.7.2-1
-  status: legacy
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - brian.thomason@eucalyptus.com
-  categories:
-    - java
-  vulnerable: true
 - repo: rosa_2019_1
   subrepo: main/release
   srcname: groovy
@@ -1554,22 +1539,6 @@
     - varun@debian.org
   categories:
     - universe/devel
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: groovy2
-  binnames:
-    - groovy2
-    - groovy2-doc
-  visiblename: groovy2
-  version: 2.4.5
-  origversion: 2.4.5-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - nomadium@debian.org
-  categories:
-    - universe/misc
   vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic-updates/universe

@@ -14,13 +14,13 @@ x install groovy
 
 ## Code insight
 
-Total: **847,643** lines of code across **5667** files in the top 5 languages.
+Total: **849,713** lines of code across **5672** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 480,603 | 116,264 | 64,962 | 3140 |
-| Java | 295,133 | 230,287 | 48,960 | 2375 |
-| AsciiDoc | 53,016 | 405 | 15,663 | 124 |
+| Groovy | 481,822 | 116,423 | 65,160 | 3144 |
+| Java | 295,908 | 230,569 | 49,027 | 2376 |
+| AsciiDoc | 53,092 | 405 | 15,682 | 124 |
 | Json | 5,184 | 0 | 34 | 7 |
 | Xml | 4,571 | 643 | 107 | 21 |
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,501 · **Forks**: 1,916 · **Open issues**: 0 · **Contributors**: 387
+- **Stars**: 5,501 · **Forks**: 1,915 · **Open issues**: 0 · **Contributors**: 387
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2013 · **Open PRs**: 31 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24414
+- **Releases**: 0 · **Merged PRs**: 2020 · **Open PRs**: 29 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24422
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 76 | 24 | 0 | 0 | 322 |
-| last60d | 2026-10-09 | 0 | 329 | 27 | 0 | 0 | 734 |
-| 90d | 2026-09-09 | 0 | 372 | 27 | 0 | 0 | 795 |
-| last180d | 2026-06-11 | 0 | 654 | 28 | 0 | 0 | 1421 |
-| 360d | 2025-12-13 | 0 | 855 | 30 | 0 | 0 | 2396 |
-| last720d | 2024-12-18 | 0 | 1032 | 31 | 0 | 0 | 3147 |
+| 30d | 2026-11-09 | 0 | 80 | 22 | 0 | 0 | 330 |
+| last60d | 2026-10-10 | 0 | 336 | 25 | 0 | 0 | 742 |
+| 90d | 2026-09-10 | 0 | 375 | 25 | 0 | 0 | 803 |
+| last180d | 2026-06-12 | 0 | 660 | 26 | 0 | 0 | 1429 |
+| 360d | 2025-12-14 | 0 | 862 | 28 | 0 | 0 | 2404 |
+| last720d | 2024-12-19 | 0 | 1038 | 29 | 0 | 0 | 3155 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for groovy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:20:45Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:14:13Z._

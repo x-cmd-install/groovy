@@ -14,15 +14,15 @@ x install groovy
 
 ## Code insight
 
-Total: **853,652** lines of code across **5687** files in the top 5 languages.
+Total: **854,500** lines of code across **5689** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 484,660 | 116,831 | 65,488 | 3154 |
-| Java | 296,923 | 230,986 | 49,212 | 2381 |
+| Groovy | 484,883 | 116,868 | 65,519 | 3155 |
+| Java | 297,540 | 231,142 | 49,274 | 2382 |
 | AsciiDoc | 53,163 | 405 | 15,691 | 124 |
 | Json | 5,184 | 0 | 34 | 7 |
-| Xml | 4,586 | 643 | 107 | 21 |
+| Xml | 4,594 | 643 | 107 | 21 |
 
 ## OpenSSF Scorecard
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,505 · **Forks**: 1,916 · **Open issues**: 0 · **Contributors**: 387
+- **Stars**: 5,507 · **Forks**: 1,916 · **Open issues**: 0 · **Contributors**: 387
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2044 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24464
+- **Releases**: 0 · **Merged PRs**: 2049 · **Open PRs**: 18 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24469
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 96 | 13 | 0 | 0 | 295 |
-| last60d | 2026-10-14 | 0 | 347 | 16 | 0 | 0 | 765 |
-| 90d | 2026-09-14 | 0 | 386 | 16 | 0 | 0 | 822 |
-| last180d | 2026-06-16 | 0 | 677 | 17 | 0 | 0 | 1458 |
-| 360d | 2025-12-18 | 0 | 884 | 19 | 0 | 0 | 2435 |
-| last720d | 2024-12-23 | 0 | 1062 | 20 | 0 | 0 | 3188 |
+| 30d | 2026-11-14 | 0 | 98 | 11 | 0 | 0 | 300 |
+| last60d | 2026-10-15 | 0 | 350 | 14 | 0 | 0 | 770 |
+| 90d | 2026-09-15 | 0 | 390 | 14 | 0 | 0 | 827 |
+| last180d | 2026-06-17 | 0 | 682 | 15 | 0 | 0 | 1463 |
+| 360d | 2025-12-19 | 0 | 889 | 17 | 0 | 0 | 2440 |
+| last720d | 2024-12-24 | 0 | 1067 | 18 | 0 | 0 | 3193 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for groovy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:05:25Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:33:23Z._

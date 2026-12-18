@@ -14,13 +14,13 @@ x install groovy
 
 ## Code insight
 
-Total: **856,362** lines of code across **5692** files in the top 5 languages.
+Total: **857,263** lines of code across **5692** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 486,080 | 117,096 | 65,657 | 3157 |
-| Java | 297,793 | 231,322 | 49,298 | 2383 |
-| AsciiDoc | 53,494 | 405 | 15,716 | 124 |
+| Groovy | 486,692 | 117,182 | 65,703 | 3157 |
+| Java | 298,079 | 231,472 | 49,336 | 2383 |
+| AsciiDoc | 53,497 | 405 | 15,716 | 124 |
 | Json | 5,184 | 0 | 34 | 7 |
 | Xml | 4,619 | 643 | 107 | 21 |
 
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2064 · **Open PRs**: 19 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24518
+- **Releases**: 0 · **Merged PRs**: 2070 · **Open PRs**: 16 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24535
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 103 | 12 | 0 | 0 | 349 |
-| last60d | 2026-10-18 | 0 | 361 | 15 | 0 | 0 | 819 |
-| 90d | 2026-09-18 | 0 | 399 | 15 | 0 | 0 | 876 |
-| last180d | 2026-06-20 | 0 | 696 | 16 | 0 | 0 | 1512 |
-| 360d | 2025-12-22 | 0 | 904 | 18 | 0 | 0 | 2489 |
-| last720d | 2024-12-27 | 0 | 1082 | 19 | 0 | 0 | 3242 |
+| 30d | 2026-11-18 | 0 | 108 | 9 | 0 | 0 | 366 |
+| last60d | 2026-10-19 | 0 | 362 | 12 | 0 | 0 | 836 |
+| 90d | 2026-09-19 | 0 | 404 | 12 | 0 | 0 | 893 |
+| last180d | 2026-06-21 | 0 | 700 | 13 | 0 | 0 | 1529 |
+| 360d | 2025-12-23 | 0 | 910 | 15 | 0 | 0 | 2506 |
+| last720d | 2024-12-28 | 0 | 1088 | 16 | 0 | 0 | 3254 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for groovy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:46:53Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:16:57Z._

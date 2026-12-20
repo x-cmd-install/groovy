@@ -14,15 +14,15 @@ x install groovy
 
 ## Code insight
 
-Total: **857,889** lines of code across **5693** files in the top 5 languages.
+Total: **861,393** lines of code across **5695** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 487,215 | 117,216 | 65,765 | 3158 |
-| Java | 298,182 | 231,493 | 49,340 | 2383 |
-| AsciiDoc | 53,497 | 405 | 15,716 | 124 |
+| Groovy | 489,929 | 117,541 | 65,924 | 3160 |
+| Java | 298,845 | 232,028 | 49,403 | 2383 |
+| AsciiDoc | 53,616 | 405 | 15,745 | 124 |
 | Json | 5,184 | 0 | 34 | 7 |
-| Xml | 4,619 | 643 | 107 | 21 |
+| Xml | 4,627 | 643 | 107 | 21 |
 
 ## OpenSSF Scorecard
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,507 · **Forks**: 1,917 · **Open issues**: 0 · **Contributors**: 387
+- **Stars**: 5,508 · **Forks**: 1,917 · **Open issues**: 0 · **Contributors**: 387
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2073 · **Open PRs**: 14 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24547
+- **Releases**: 0 · **Merged PRs**: 2090 · **Open PRs**: 14 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24575
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 110 | 7 | 0 | 0 | 378 |
-| last60d | 2026-10-20 | 0 | 363 | 10 | 0 | 0 | 848 |
-| 90d | 2026-09-20 | 0 | 405 | 10 | 0 | 0 | 905 |
-| last180d | 2026-06-22 | 0 | 702 | 11 | 0 | 0 | 1541 |
-| 360d | 2025-12-24 | 0 | 913 | 13 | 0 | 0 | 2518 |
-| last720d | 2024-12-29 | 0 | 1091 | 14 | 0 | 0 | 3263 |
+| 30d | 2026-11-20 | 0 | 124 | 8 | 0 | 0 | 191 |
+| last60d | 2026-10-21 | 0 | 372 | 10 | 0 | 0 | 781 |
+| 90d | 2026-09-21 | 0 | 422 | 10 | 0 | 0 | 920 |
+| last180d | 2026-06-23 | 0 | 715 | 11 | 0 | 0 | 1521 |
+| 360d | 2025-12-25 | 0 | 930 | 13 | 0 | 0 | 2535 |
+| last720d | 2024-12-30 | 0 | 1108 | 14 | 0 | 0 | 3290 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for groovy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:21:40Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:58:43Z._

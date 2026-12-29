@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,507 · **Forks**: 1,919 · **Open issues**: 0 · **Contributors**: 388
+- **Stars**: 5,507 · **Forks**: 1,920 · **Open issues**: 0 · **Contributors**: 388
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2094 · **Open PRs**: 28 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24584
+- **Releases**: 0 · **Merged PRs**: 2100 · **Open PRs**: 23 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24585
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 92 | 18 | 0 | 0 | 174 |
-| last60d | 2026-10-29 | 0 | 294 | 23 | 0 | 0 | 622 |
-| 90d | 2026-09-29 | 0 | 422 | 24 | 0 | 0 | 926 |
-| last180d | 2026-07-01 | 0 | 694 | 25 | 0 | 0 | 1492 |
-| 360d | 2026-01-02 | 0 | 934 | 26 | 0 | 0 | 2541 |
-| last720d | 2025-01-07 | 0 | 1109 | 28 | 0 | 0 | 3268 |
+| 30d | 2026-11-29 | 0 | 92 | 13 | 0 | 0 | 175 |
+| last60d | 2026-10-30 | 0 | 282 | 18 | 0 | 0 | 623 |
+| 90d | 2026-09-30 | 0 | 428 | 19 | 0 | 0 | 927 |
+| last180d | 2026-07-02 | 0 | 697 | 20 | 0 | 0 | 1493 |
+| 360d | 2026-01-03 | 0 | 940 | 21 | 0 | 0 | 2542 |
+| last720d | 2025-01-08 | 0 | 1115 | 23 | 0 | 0 | 3269 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for groovy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:45:12Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:34Z._

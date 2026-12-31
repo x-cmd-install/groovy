@@ -14,12 +14,12 @@ x install groovy
 
 ## Code insight
 
-Total: **863,086** lines of code across **5704** files in the top 5 languages.
+Total: **863,118** lines of code across **5704** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 491,188 | 117,741 | 66,126 | 3166 |
-| Java | 299,265 | 232,341 | 49,465 | 2386 |
+| Groovy | 491,211 | 117,742 | 66,128 | 3166 |
+| Java | 299,274 | 232,342 | 49,466 | 2386 |
 | AsciiDoc | 53,620 | 405 | 15,745 | 124 |
 | Json | 5,184 | 0 | 34 | 7 |
 | Xml | 4,637 | 643 | 107 | 21 |
@@ -42,22 +42,37 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,508 · **Forks**: 1,920 · **Open issues**: 0 · **Contributors**: 388
+- **Stars**: 5,507 · **Forks**: 1,920 · **Open issues**: 0 · **Contributors**: 388
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2103 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24588
+- **Releases**: 0 · **Merged PRs**: 2104 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 24590
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 94 | 11 | 0 | 0 | 178 |
-| last60d | 2026-10-31 | 0 | 264 | 16 | 0 | 0 | 626 |
-| 90d | 2026-10-01 | 0 | 431 | 17 | 0 | 0 | 930 |
-| last180d | 2026-07-03 | 0 | 700 | 18 | 0 | 0 | 1496 |
-| 360d | 2026-01-04 | 0 | 943 | 19 | 0 | 0 | 2545 |
-| last720d | 2025-01-09 | 0 | 1118 | 21 | 0 | 0 | 3272 |
+| 30d | 2026-12-01 | 0 | 94 | 10 | 0 | 0 | 180 |
+| last60d | 2026-11-01 | 0 | 260 | 15 | 0 | 0 | 628 |
+| 90d | 2026-10-02 | 0 | 432 | 16 | 0 | 0 | 932 |
+| last180d | 2026-07-04 | 0 | 701 | 17 | 0 | 0 | 1498 |
+| 360d | 2026-01-05 | 0 | 944 | 18 | 0 | 0 | 2547 |
+| last720d | 2025-01-10 | 0 | 1119 | 20 | 0 | 0 | 3273 |
+
+## Distribution status
+
+Reported by **114** distros on [repology.org](https://repology.org/project/groovy). **7** are ✅ on the latest upstream release, **77** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.5.23` | ⚠️ outdated |
+| Debian 14 | `2.5.23` | ⚠️ outdated |
+| Debian 13 | `2.4.21` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.4.21` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.4.21` | ⚠️ outdated |
+| Arch | `6.0.0` | ⚠️ outdated |
+| Homebrew | `6.0.2` | ✅ latest |
+| Nix unstable | `6.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +83,4 @@ Install metadata for groovy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:23:16Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:29:48Z._

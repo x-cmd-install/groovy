@@ -2,107 +2,107 @@ about:
   description: "Apache Groovy: A powerful multi-faceted programming language for the JVM platform"
   license: Apache-2.0
   homepage: https://groovy-lang.org
-  head: a1b534c
+  head: 1cf6a17
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:50:01Z
+  collectedAt: 2027-01-02T07:14:12Z
 timeline:
   created: 2015-04-16
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 5506
+  star: 5505
   watcher: 215
-  fork: 1921
+  fork: 1922
   release: 0
   contributor: 389
-  pullRequest: 3492
+  pullRequest: 3494
   issue: 0
 language:
-  Groovy: 26274911
-  Java: 23295418
+  Groovy: 26276811
+  Java: 23295916
   Shell: 113593
   HTML: 91653
   ANTLR: 89838
   CSS: 61896
-  Batchfile: 27477
+  Batchfile: 27751
   Python: 18287
   Go Template: 5921
   JavaScript: 4659
   Smarty: 1904
-totalBytes: 49985557
+totalBytes: 49988229
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 95
-    openPR: 19
+    mergedPR: 97
+    openPR: 15
     closedIssue: 0
     openIssue: 0
-    commit: 183
+    commit: 189
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 256
-    openPR: 24
+    mergedPR: 241
+    openPR: 20
     closedIssue: 0
     openIssue: 0
-    commit: 631
+    commit: 637
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 433
+    mergedPR: 434
+    openPR: 21
+    closedIssue: 0
+    openIssue: 0
+    commit: 941
+  last180d:
+    since: 2026-07-06
+    release: 0
+    mergedPR: 694
+    openPR: 22
+    closedIssue: 0
+    openIssue: 0
+    commit: 1507
+  last360d:
+    since: 2026-01-07
+    release: 0
+    mergedPR: 949
+    openPR: 23
+    closedIssue: 0
+    openIssue: 0
+    commit: 2556
+  last720d:
+    since: 2025-01-12
+    release: 0
+    mergedPR: 1124
     openPR: 25
     closedIssue: 0
     openIssue: 0
-    commit: 935
-  last180d:
-    since: 2026-07-05
-    release: 0
-    mergedPR: 692
-    openPR: 26
-    closedIssue: 0
-    openIssue: 0
-    commit: 1501
-  last360d:
-    since: 2026-01-06
-    release: 0
-    mergedPR: 945
-    openPR: 27
-    closedIssue: 0
-    openIssue: 0
-    commit: 2550
-  last720d:
-    since: 2025-01-11
-    release: 0
-    mergedPR: 1120
-    openPR: 29
-    closedIssue: 0
-    openIssue: 0
-    commit: 3273
+    commit: 3269
 total:
   release: 0
-  mergedPR: 2105
-  openPR: 29
+  mergedPR: 2109
+  openPR: 25
   closedIssue: 0
   openIssue: 0
-  commit: 24593
+  commit: 24599
 ---
 path: /home/runner/.x-repo/github.com/apache/groovy
-collectedAt: 2027-01-01T07:50:46Z
+collectedAt: 2027-01-02T07:15:02Z
 loc:
   Groovy:
-    code: 491264
-    comments: 117746
-    blanks: 66131
+    code: 491324
+    comments: 117749
+    blanks: 66139
     files: 3166
   Java:
-    code: 299284
-    comments: 232349
+    code: 299292
+    comments: 232351
     blanks: 49467
     files: 2386
   AsciiDoc:
@@ -181,9 +181,9 @@ loc:
     blanks: 460
     files: 74
 total:
-  code: 863969
-  comments: 361903
-  blanks: 134521
+  code: 864037
+  comments: 361908
+  blanks: 134529
   files: 5940
 ---
 date: "2026-12-28"
